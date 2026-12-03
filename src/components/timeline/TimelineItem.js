@@ -7,13 +7,13 @@ import {
   PiToolboxFill,
 } from "react-icons/pi";
 
-const COMPANY_ICON_OVERRIDES = {
-  "HRC Education Canada": PiToolboxFill,
+const ICON_OVERRIDES = {
+  toolbox: PiToolboxFill,
 };
 
 const getJobIcon = (eachExp) => {
-  if (COMPANY_ICON_OVERRIDES[eachExp.company]) {
-    return COMPANY_ICON_OVERRIDES[eachExp.company];
+  if (ICON_OVERRIDES[eachExp.icon]) {
+    return ICON_OVERRIDES[eachExp.icon];
   }
   const jobTitle = eachExp.jobTitle || "";
   if (/リード|lead/i.test(jobTitle)) return PiStarFill;

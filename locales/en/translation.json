@@ -2,47 +2,43 @@
   "frontPage": {
     "subHead": "Specialized in WordPress theme and front-end development.",
     "viewCv": "View CV",
-    "aboutMe": "After completing the New Media Design and Web Development program at the British Columbia Institute of Technology (BCIT) in Vancouver, Canada in 2018, he worked as a company's in-house web manager. He then spent about two years from 2020 at a web production company, where he worked as a web developer mainly in charge of WordPress theme development. After that, he worked as a web developer at a merchandise company headquartered in Canada, with branch offices in Europe, Hong Kong, and the United States. He currently works in Tokyo, mainly building websites and tools to improve workflow efficiency.",
+    "aboutMe": "After completing the New Media Design and Web Development program at the British Columbia Institute of Technology (BCIT) in Vancouver, Canada in 2018, he worked as a company's in-house web manager. He then spent about two years from 2020 at a web production company, where he worked as a web developer mainly in charge of WordPress theme development. After that, he worked as a web developer at a merchandise company headquartered in Canada with overseas branch offices. He currently works in Tokyo, mainly building websites and tools to improve workflow efficiency.",
     "timeline": [
       {
-        "company": "DataStrategy Inc. (Medical Alliance, Medical Frontier)",
+        "company": "Medical Consulting Company",
         "jobTitle": "Lead WordPress developer",
         "period": "2023 3月 - 現在",
         "area": "日本、東京",
-        "srcImg": "drbateryLogo",
         "description": "An organization providing operational support to medical clinics. As a Front-End, WordPress, and PHP Engineer, I am mainly responsible for the operation, maintenance, and development of our company’s website and internal systems. My tech stack includes HTML, SCSS, and JavaScript (jQuery), and I also handle backend implementation when needed using PHP, WordPress, and Node.js. Additionally, I develop automation tools to streamline workflows and reduce workload."
       },
       {
-        "company": "Richmond International Technology Corp.",
+        "company": "Battery Retail Company",
         "jobTitle": "Web developer",
         "period": "Mar 2022 - Jan 2023",
         "area": "Vancouver, British Columbia, Canada",
-        "srcImg": "drbateryLogo",
-        "description": "This company is based in Canada, with branches in Europe, the United States, and Hong Kong, mainly selling and operating batteries as products. The technologies I used through working here were HTML, SCSS, jQuery, and rarely VB.net. There was no version control system before I joined, so introducing git and GitHub was a significant improvement for the dev team. I worked on the Shopify project to modernize their websites, so the experience involved with this was great for me."
+        "description": "This company is based in Canada, with overseas branches, mainly selling and operating batteries as products. The technologies I used through working here were HTML, SCSS, jQuery, and rarely VB.net. There was no version control system before I joined, so introducing git and GitHub was a significant improvement for the dev team. I worked on the Shopify project to modernize their websites, so the experience involved with this was great for me."
       },
       {
-        "company": "Mellow Plus Creative Inc.",
+        "company": "Media Agency",
         "jobTitle": "Web developer",
         "period": "Jun 2020 - Mar 2022",
         "area": "Vancouver, British Columbia, Canada",
-        "srcImg": "mellow_Logo",
         "description": "This company is a media agency based in Vancouver, Canada, that mainly works on local restaurants for their marketing. I was primarily responsible for website creation and maintenance using WordPress and other front-end development technologies. As technology stacks, I create websites using HTML, SCSS, jQuery, PHP, and WordPress. Moreover, I used PHP and GAS as the backend to create a simple reservation system that links the google calendar API. In addition, introducing 'wordmove' simplifies their website's production management and development to keep their projects running smoothly."
       },
       {
-        "company": "HRC Education Canada",
+        "company": "Study Abroad Agency",
+        "icon": "toolbox",
         "jobTitle": "Web Developer and Designer",
         "period": "Dec 2018 - Jun 2019",
         "area": "Vancouver, British Columbia, Canada",
-        "srcImg": "hrc_logo",
         "description": "This company is a start-up study-abroad agency in Vancouver, Canada. My duties included creating their websites using HTML, SCSS, jQuery, and PHP, including the design with Figma. Also, making and designing the logo, booklets, and business cards with Photoshop and Illustrator were other things I worked on."
       },
       {
-        "company": "Keller Williams Realty, Inc.",
+        "company": "Real Estate Franchise",
         "jobTitle": "Website Administrator",
         "period": "Sep 2018",
         "area": "Vancouver, British Columbia, Canada",
-        "srcImg": "keller_logo",
-        "description": "This company is a real estate franchise headquartered in Austin, Texas, USA. I worked as an intern at the Vancouver branch office in Canada during my schooling in Vancouver, Canada. I mainly updated the website and entered data into the internal system."
+        "description": "This company is a real estate franchise headquartered in the USA. I worked as an intern at the Vancouver branch office in Canada during my schooling in Vancouver, Canada. I mainly updated the website and entered data into the internal system."
       }
     ]
   },
